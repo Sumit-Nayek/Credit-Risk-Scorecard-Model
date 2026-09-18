@@ -4,7 +4,7 @@ A machine learning project for building an interpretable **credit risk scorecard
 
 ---
 
-## 📌 Overview
+## Overview
 
 This project walks through the full pipeline of building a credit scoring model:
 
