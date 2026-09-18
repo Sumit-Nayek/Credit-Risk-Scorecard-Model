@@ -70,7 +70,7 @@ Open the Jupyter notebooks in the `notebooks/` folder and run them in order to r
 
 ---
 
-## 📊 Results
+## Results
 
 | Metric | Score |
 |--------|-------|
