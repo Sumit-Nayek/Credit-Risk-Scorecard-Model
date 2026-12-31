@@ -15,13 +15,13 @@ This project walks through the full pipeline of building a credit scoring model:
 - Scorecard generation from model coefficients
 - Model evaluation (AUC, KS, Gini, etc.)
 
-The goal is to produce a transparent, business-friendly scorecard that financial institutions can use to assess loan applicants' creditworthiness.
+The goal is to produce a transparent, business friendly scorecard that financial institutions can use to assess loan applicants' creditworthiness.
 
 ---
 
 ## 🚀 Features
 
-- ✅ End-to-end credit risk modeling pipeline
+- ✅ End to end credit risk modeling pipeline
 - ✅ Weight of Evidence (WOE) & Information Value (IV) based feature selection
 - ✅ Interpretable Logistic Regression scorecard
 - ✅ Model performance evaluation (ROC-AUC, KS statistic, Gini coefficient)
